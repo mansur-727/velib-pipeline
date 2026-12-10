@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-10 21:47 UTC. Number of pipeline runs so far: **12**.*
+*Generated automatically by `src/report.py` on 2026-12-10 23:09 UTC. Number of pipeline runs so far: **13**.*
 
-## Latest run (2026-12-10T21:47:37+00:00)
+## Latest run (2026-12-10T23:09:20+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 2.7 % |
-| KPI 2 - Full-station rate | 1.5 % |
-| KPI 3 - Fleet availability | 40.6 % |
-| KPI 4 - E-bike share of parked bikes | 39.4 % |
-| Weather | 10.7 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 2.4 % |
+| KPI 2 - Full-station rate | 2.3 % |
+| KPI 3 - Fleet availability | 41.1 % |
+| KPI 4 - E-bike share of parked bikes | 39.7 % |
+| Weather | 10.5 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 11 | 6.5 | 3.3 |
+| dry | 12 | 6.2 | 3.2 |
 | rain | 1 | 4.5 | 2.5 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17278902806 | Rouget de L'isle - Watteau | 12 | 83.3 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 12 | 75.0 | 0.0 |
-| 54000625 | Repos - Cimetière du Père Lachaise | 12 | 75.0 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 12 | 75.0 | 0.0 |
-| 20637435296 | Haxo - Darcy | 12 | 75.0 | 0.0 |
-| 15409531 | Méchain - Faubourg Saint-Jacques | 12 | 75.0 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 12 | 75.0 | 0.0 |
-| 6512 | Porte de Ménilmontant | 12 | 66.7 | 0.0 |
-| 213694482 | Botzaris - Parc des Buttes Chaumont | 12 | 66.7 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 12 | 66.7 | 0.0 |
+| 17278902806 | Rouget de L'isle - Watteau | 13 | 76.9 | 0.0 |
+| 15409531 | Méchain - Faubourg Saint-Jacques | 13 | 76.9 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 13 | 69.2 | 0.0 |
+| 54000625 | Repos - Cimetière du Père Lachaise | 13 | 69.2 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 13 | 69.2 | 0.0 |
+| 20637435296 | Haxo - Darcy | 13 | 69.2 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 13 | 69.2 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 13 | 69.2 | 0.0 |
+| 6512 | Porte de Ménilmontant | 13 | 61.5 | 0.0 |
+| 213694482 | Botzaris - Parc des Buttes Chaumont | 13 | 61.5 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -51,3 +51,4 @@
 | 10 | 2026-12-10T18:51:16+00:00 | 1502 | 4.5 | 2.5 | 39.0 | 38.0 | 11.3 | 0.1 | 1 |
 | 11 | 2026-12-10T20:22:47+00:00 | 1502 | 2.7 | 2.3 | 40.7 | 39.4 | 10.8 | 0.0 | 0 |
 | 12 | 2026-12-10T21:47:37+00:00 | 1502 | 2.7 | 1.5 | 40.6 | 39.4 | 10.7 | 0.0 | 0 |
+| 13 | 2026-12-10T23:09:20+00:00 | 1502 | 2.4 | 2.3 | 41.1 | 39.7 | 10.5 | 0.0 | 0 |
