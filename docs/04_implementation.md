@@ -66,7 +66,9 @@ See the always-current numbers in [latest_kpis.md](latest_kpis.md).
 - **Problem stations:** after only a few runs, each station has very few snapshots, so a station that was empty once shows "100 %". This ranking becomes reliable once the pipeline has collected many runs over several days.
 - **Rain vs dry (KPI 5):** not enough data yet. The pipeline keeps collecting every 30 minutes, so this comparison will become meaningful over the coming days.
 
-**Interpretation for the operator:** even at midday, roughly 1 in 11 stations had no bike. Rebalancing should focus on bringing bikes to empty stations rather than emptying full ones. The automatically updated [KPI report](latest_kpis.md) shows the current values after every run.
+**Update after 7 runs (12:34–14:33 Paris time):** the empty-station rate fell from 8.8 % to 7.3 % over lunchtime. 10 stations were empty in all 7 snapshots. 7 of them are on Paris's hills (Ménilmontant, Buttes-Chaumont, Montmartre), likely because riders go downhill but rarely uphill.
+
+**Interpretation for the operator:** even at midday, between 1 in 11 and 1 in 14 stations had no bike. Rebalancing should focus on bringing bikes to empty stations rather than emptying full ones. The automatically updated [KPI report](latest_kpis.md) shows the current values after every run.
 
 <!-- Fill in after your runs, e.g.:
 - Over N runs, on average X % of active stations were empty and Y % were full.
