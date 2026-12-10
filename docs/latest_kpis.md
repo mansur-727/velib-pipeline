@@ -1,38 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-10 17:24 UTC. Number of pipeline runs so far: **9**.*
+*Generated automatically by `src/report.py` on 2026-12-10 18:51 UTC. Number of pipeline runs so far: **10**.*
 
-## Latest run (2026-12-10T17:24:30+00:00)
+## Latest run (2026-12-10T18:51:16+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 4.6 % |
-| KPI 2 - Full-station rate | 1.5 % |
-| KPI 3 - Fleet availability | 36.9 % |
-| KPI 4 - E-bike share of parked bikes | 36.1 % |
-| Weather | 11.8 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 4.5 % |
+| KPI 2 - Full-station rate | 2.5 % |
+| KPI 3 - Fleet availability | 39.0 % |
+| KPI 4 - E-bike share of parked bikes | 38.0 % |
+| Weather | 11.3 °C, 0.1 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
 | dry | 9 | 7.3 | 3.6 |
+| rain | 1 | 4.5 | 2.5 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 6512 | Porte de Ménilmontant | 9 | 88.9 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 9 | 88.9 | 0.0 |
-| 213694482 | Botzaris - Parc des Buttes Chaumont | 9 | 88.9 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 9 | 88.9 | 0.0 |
-| 20637435296 | Haxo - Darcy | 9 | 88.9 | 0.0 |
-| 17992442278 | Place du 8 Mai 1945 | 9 | 88.9 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 9 | 88.9 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 9 | 77.8 | 0.0 |
-| 6497 | Duhamel - André Gide | 9 | 77.8 | 0.0 |
-| 648227675 | Auguste Cain - Jean Moulin | 9 | 77.8 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 10 | 90.0 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 10 | 80.0 | 0.0 |
+| 6512 | Porte de Ménilmontant | 10 | 80.0 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 10 | 80.0 | 0.0 |
+| 213694482 | Botzaris - Parc des Buttes Chaumont | 10 | 80.0 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 10 | 80.0 | 0.0 |
+| 20637435296 | Haxo - Darcy | 10 | 80.0 | 0.0 |
+| 19006016846 | Simon Bolivar - Henri Turot | 10 | 80.0 | 0.0 |
+| 17992442278 | Place du 8 Mai 1945 | 10 | 80.0 | 0.0 |
+| 17278902806 | Rouget de L'isle - Watteau | 10 | 80.0 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -47,3 +48,4 @@
 | 7 | 2026-12-10T13:33:29+00:00 | 1502 | 7.3 | 3.9 | 41.3 | 39.3 | 12.1 | 0.0 | 0 |
 | 8 | 2026-12-10T15:37:09+00:00 | 1502 | 6.3 | 3.1 | 40.5 | 38.8 | 12.3 | 0.0 | 0 |
 | 9 | 2026-12-10T17:24:30+00:00 | 1502 | 4.6 | 1.5 | 36.9 | 36.1 | 11.8 | 0.0 | 0 |
+| 10 | 2026-12-10T18:51:16+00:00 | 1502 | 4.5 | 2.5 | 39.0 | 38.0 | 11.3 | 0.1 | 1 |
