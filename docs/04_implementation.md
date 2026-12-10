@@ -52,7 +52,8 @@ Runs the KPI queries and writes the Markdown report [latest_kpis.md](latest_kpis
 - **`run_log` table / KPI report**: "Number of pipeline runs so far" increases with every run.
 
 _Screenshots:_
-![Pipeline runs](actions_runs.png.png)
+![Pipeline runs](actions_runs.png%20%282%29.png)
+
 ## 4.4 Results & interpretation
 See the always-current numbers in [latest_kpis.md](latest_kpis.md).
 
