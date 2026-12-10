@@ -57,6 +57,17 @@ _Screenshots:_
 ## 4.4 Results & interpretation
 See the always-current numbers in [latest_kpis.md](latest_kpis.md).
 
+**First results (run 1, 10 December 2026, 11:34 UTC):**
+
+- The pipeline found **1,502 active Vélib' stations**.
+- **8.8 %** of active stations were **empty** (no bike available) and **4.4 %** were **full** (no free dock). Empty stations are about twice as common as full ones, so the bigger service problem is missing bikes.
+- **Fleet availability was 41 %**: about 4 out of 10 docks had a bike. The rest were free or their bikes were being ridden.
+- **E-bikes were 39.4 %** of the parked bikes.
+- **Problem stations:** after only a few runs, each station has very few snapshots, so a station that was empty once shows "100 %". This ranking becomes reliable once the pipeline has collected many runs over several days.
+- **Rain vs dry (KPI 5):** not enough data yet. The pipeline keeps collecting every 30 minutes, so this comparison will become meaningful over the coming days.
+
+**Interpretation for the operator:** even at midday, roughly 1 in 11 stations had no bike. Rebalancing should focus on bringing bikes to empty stations rather than emptying full ones. The automatically updated [KPI report](latest_kpis.md) shows the current values after every run.
+
 <!-- Fill in after your runs, e.g.:
 - Over N runs, on average X % of active stations were empty and Y % were full.
 - Empty stations are a bigger problem than full stations (or the other way round).
