@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-11 06:32 UTC. Number of pipeline runs so far: **17**.*
+*Generated automatically by `src/report.py` on 2026-12-11 08:53 UTC. Number of pipeline runs so far: **18**.*
 
-## Latest run (2026-12-11T06:32:09+00:00)
+## Latest run (2026-12-11T08:53:11+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 3.2 % |
-| KPI 2 - Full-station rate | 1.5 % |
-| KPI 3 - Fleet availability | 41.7 % |
-| KPI 4 - E-bike share of parked bikes | 39.8 % |
-| Weather | 9.7 °C, 0.1 mm rain |
+| KPI 1 - Empty-station rate | 7.3 % |
+| KPI 2 - Full-station rate | 2.7 % |
+| KPI 3 - Fleet availability | 40.2 % |
+| KPI 4 - E-bike share of parked bikes | 38.7 % |
+| Weather | 9.3 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 15 | 5.5 | 3.2 |
+| dry | 16 | 5.6 | 3.1 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 17 | 76.5 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 17 | 64.7 | 0.0 |
-| 255207155 | Lassus - Delouvain | 17 | 58.8 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 17 | 58.8 | 0.0 |
-| 17278902806 | Rouget de L'isle - Watteau | 17 | 58.8 | 0.0 |
-| 15409531 | Méchain - Faubourg Saint-Jacques | 17 | 58.8 | 5.9 |
-| 85123644 | Pyrénées - Ménilmontant | 17 | 52.9 | 0.0 |
-| 6512 | Porte de Ménilmontant | 17 | 52.9 | 0.0 |
-| 54000625 | Repos - Cimetière du Père Lachaise | 17 | 52.9 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 17 | 52.9 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 18 | 77.8 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 18 | 66.7 | 0.0 |
+| 255207155 | Lassus - Delouvain | 18 | 61.1 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 18 | 61.1 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 18 | 55.6 | 0.0 |
+| 6512 | Porte de Ménilmontant | 18 | 55.6 | 0.0 |
+| 54000625 | Repos - Cimetière du Père Lachaise | 18 | 55.6 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 18 | 55.6 | 0.0 |
+| 17278902806 | Rouget de L'isle - Watteau | 18 | 55.6 | 0.0 |
+| 15409531 | Méchain - Faubourg Saint-Jacques | 18 | 55.6 | 5.6 |
 
 ## History (last 48 runs)
 
@@ -56,3 +56,4 @@
 | 15 | 2026-12-11T02:45:11+00:00 | 1502 | 2.5 | 3.7 | 42.4 | 40.6 | 10.0 | 0.0 | 0 |
 | 16 | 2026-12-11T04:34:14+00:00 | 1502 | 2.5 | 3.0 | 42.6 | 40.4 | 9.9 | 0.0 | 0 |
 | 17 | 2026-12-11T06:32:09+00:00 | 1502 | 3.2 | 1.5 | 41.7 | 39.8 | 9.7 | 0.1 | 1 |
+| 18 | 2026-12-11T08:53:11+00:00 | 1502 | 7.3 | 2.7 | 40.2 | 38.7 | 9.3 | 0.0 | 0 |
