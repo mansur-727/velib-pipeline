@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-11 02:45 UTC. Number of pipeline runs so far: **15**.*
+*Generated automatically by `src/report.py` on 2026-12-11 04:34 UTC. Number of pipeline runs so far: **16**.*
 
-## Latest run (2026-12-11T02:45:11+00:00)
+## Latest run (2026-12-11T04:34:14+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
 | KPI 1 - Empty-station rate | 2.5 % |
-| KPI 2 - Full-station rate | 3.7 % |
-| KPI 3 - Fleet availability | 42.4 % |
-| KPI 4 - E-bike share of parked bikes | 40.6 % |
-| Weather | 10.0 °C, 0.0 mm rain |
+| KPI 2 - Full-station rate | 3.0 % |
+| KPI 3 - Fleet availability | 42.6 % |
+| KPI 4 - E-bike share of parked bikes | 40.4 % |
+| Weather | 9.9 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 14 | 5.7 | 3.2 |
+| dry | 15 | 5.5 | 3.2 |
 | rain | 1 | 4.5 | 2.5 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 15 | 73.3 | 0.0 |
-| 17278902806 | Rouget de L'isle - Watteau | 15 | 66.7 | 0.0 |
-| 15409531 | Méchain - Faubourg Saint-Jacques | 15 | 66.7 | 6.7 |
-| 85123644 | Pyrénées - Ménilmontant | 15 | 60.0 | 0.0 |
-| 54000625 | Repos - Cimetière du Père Lachaise | 15 | 60.0 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 15 | 60.0 | 0.0 |
-| 255207155 | Lassus - Delouvain | 15 | 60.0 | 0.0 |
-| 20637435296 | Haxo - Darcy | 15 | 60.0 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 15 | 60.0 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 15 | 60.0 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 16 | 75.0 | 0.0 |
+| 255207155 | Lassus - Delouvain | 16 | 62.5 | 0.0 |
+| 17278902806 | Rouget de L'isle - Watteau | 16 | 62.5 | 0.0 |
+| 15409531 | Méchain - Faubourg Saint-Jacques | 16 | 62.5 | 6.3 |
+| 13372702 | Saint-Fargeau - Mortier | 16 | 62.5 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 16 | 56.3 | 0.0 |
+| 54000625 | Repos - Cimetière du Père Lachaise | 16 | 56.3 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 16 | 56.3 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 16 | 56.3 | 0.0 |
+| 20637435296 | Haxo - Darcy | 16 | 56.3 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -54,3 +54,4 @@
 | 13 | 2026-12-10T23:09:20+00:00 | 1502 | 2.4 | 2.3 | 41.1 | 39.7 | 10.5 | 0.0 | 0 |
 | 14 | 2026-12-11T00:35:38+00:00 | 1502 | 3.3 | 2.4 | 41.4 | 39.7 | 10.2 | 0.0 | 0 |
 | 15 | 2026-12-11T02:45:11+00:00 | 1502 | 2.5 | 3.7 | 42.4 | 40.6 | 10.0 | 0.0 | 0 |
+| 16 | 2026-12-11T04:34:14+00:00 | 1502 | 2.5 | 3.0 | 42.6 | 40.4 | 9.9 | 0.0 | 0 |
