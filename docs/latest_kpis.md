@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-11 08:53 UTC. Number of pipeline runs so far: **18**.*
+*Generated automatically by `src/report.py` on 2026-12-11 10:36 UTC. Number of pipeline runs so far: **19**.*
 
-## Latest run (2026-12-11T08:53:11+00:00)
+## Latest run (2026-12-11T10:36:48+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 7.3 % |
-| KPI 2 - Full-station rate | 2.7 % |
-| KPI 3 - Fleet availability | 40.2 % |
-| KPI 4 - E-bike share of parked bikes | 38.7 % |
-| Weather | 9.3 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 7.4 % |
+| KPI 2 - Full-station rate | 3.4 % |
+| KPI 3 - Fleet availability | 41.2 % |
+| KPI 4 - E-bike share of parked bikes | 39.4 % |
+| Weather | 9.4 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 16 | 5.6 | 3.1 |
+| dry | 17 | 5.7 | 3.2 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 18 | 77.8 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 18 | 66.7 | 0.0 |
-| 255207155 | Lassus - Delouvain | 18 | 61.1 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 18 | 61.1 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 18 | 55.6 | 0.0 |
-| 6512 | Porte de Ménilmontant | 18 | 55.6 | 0.0 |
-| 54000625 | Repos - Cimetière du Père Lachaise | 18 | 55.6 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 18 | 55.6 | 0.0 |
-| 17278902806 | Rouget de L'isle - Watteau | 18 | 55.6 | 0.0 |
-| 15409531 | Méchain - Faubourg Saint-Jacques | 18 | 55.6 | 5.6 |
+| 17261310217 | Saint-Germain - Verdun | 19 | 78.9 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 19 | 68.4 | 0.0 |
+| 255207155 | Lassus - Delouvain | 19 | 63.2 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 19 | 63.2 | 0.0 |
+| 6512 | Porte de Ménilmontant | 19 | 57.9 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 19 | 57.9 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 19 | 57.9 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 19 | 52.6 | 0.0 |
+| 54000625 | Repos - Cimetière du Père Lachaise | 19 | 52.6 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 19 | 52.6 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -57,3 +57,4 @@
 | 16 | 2026-12-11T04:34:14+00:00 | 1502 | 2.5 | 3.0 | 42.6 | 40.4 | 9.9 | 0.0 | 0 |
 | 17 | 2026-12-11T06:32:09+00:00 | 1502 | 3.2 | 1.5 | 41.7 | 39.8 | 9.7 | 0.1 | 1 |
 | 18 | 2026-12-11T08:53:11+00:00 | 1502 | 7.3 | 2.7 | 40.2 | 38.7 | 9.3 | 0.0 | 0 |
+| 19 | 2026-12-11T10:36:48+00:00 | 1502 | 7.4 | 3.4 | 41.2 | 39.4 | 9.4 | 0.0 | 0 |
