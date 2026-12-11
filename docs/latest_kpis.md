@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-11 17:26 UTC. Number of pipeline runs so far: **23**.*
+*Generated automatically by `src/report.py` on 2026-12-11 18:45 UTC. Number of pipeline runs so far: **24**.*
 
-## Latest run (2026-12-11T17:25:57+00:00)
+## Latest run (2026-12-11T18:45:26+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
 | KPI 1 - Empty-station rate | 5.0 % |
-| KPI 2 - Full-station rate | 1.5 % |
-| KPI 3 - Fleet availability | 36.8 % |
-| KPI 4 - E-bike share of parked bikes | 35.9 % |
-| Weather | 7.9 °C, 0.0 mm rain |
+| KPI 2 - Full-station rate | 2.3 % |
+| KPI 3 - Fleet availability | 38.0 % |
+| KPI 4 - E-bike share of parked bikes | 36.9 % |
+| Weather | 7.1 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 21 | 5.7 | 3.0 |
+| dry | 22 | 5.7 | 2.9 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 23 | 82.6 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 23 | 73.9 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 23 | 65.2 | 0.0 |
-| 255207155 | Lassus - Delouvain | 23 | 60.9 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 23 | 56.5 | 0.0 |
-| 875078767 | Lieutenant Chauré - Etienne Marey | 23 | 52.2 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 23 | 52.2 | 0.0 |
-| 6512 | Porte de Ménilmontant | 23 | 52.2 | 0.0 |
-| 52453 | Le Vau - Maurice Bertaux | 23 | 52.2 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 23 | 52.2 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 24 | 83.3 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 24 | 70.8 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 24 | 62.5 | 0.0 |
+| 255207155 | Lassus - Delouvain | 24 | 58.3 | 0.0 |
+| 875078767 | Lieutenant Chauré - Etienne Marey | 24 | 54.2 | 0.0 |
+| 6512 | Porte de Ménilmontant | 24 | 54.2 | 0.0 |
+| 52453 | Le Vau - Maurice Bertaux | 24 | 54.2 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 24 | 54.2 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 24 | 50.0 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 24 | 50.0 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -62,3 +62,4 @@
 | 21 | 2026-12-11T14:13:11+00:00 | 1502 | 5.8 | 2.4 | 40.4 | 38.7 | 8.8 | 0.0 | 0 |
 | 22 | 2026-12-11T15:58:05+00:00 | 1502 | 6.1 | 2.4 | 39.4 | 37.7 | 8.1 | 0.0 | 0 |
 | 23 | 2026-12-11T17:25:57+00:00 | 1502 | 5.0 | 1.5 | 36.8 | 35.9 | 7.9 | 0.0 | 0 |
+| 24 | 2026-12-11T18:45:26+00:00 | 1502 | 5.0 | 2.3 | 38.0 | 36.9 | 7.1 | 0.0 | 0 |
