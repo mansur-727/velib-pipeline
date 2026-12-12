@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-12 13:00 UTC. Number of pipeline runs so far: **36**.*
+*Generated automatically by `src/report.py` on 2026-12-12 14:43 UTC. Number of pipeline runs so far: **37**.*
 
-## Latest run (2026-12-12T13:00:32+00:00)
+## Latest run (2026-12-12T14:43:33+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1496 |
-| KPI 1 - Empty-station rate | 3.4 % |
-| KPI 2 - Full-station rate | 1.9 % |
-| KPI 3 - Fleet availability | 39.1 % |
-| KPI 4 - E-bike share of parked bikes | 38.0 % |
-| Weather | 7.5 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 5.3 % |
+| KPI 2 - Full-station rate | 2.9 % |
+| KPI 3 - Fleet availability | 38.4 % |
+| KPI 4 - E-bike share of parked bikes | 37.3 % |
+| Weather | 7.8 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 34 | 4.7 | 2.6 |
+| dry | 35 | 4.7 | 2.6 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 36 | 66.7 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 36 | 52.8 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 36 | 50.0 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 36 | 50.0 | 2.8 |
-| 875078767 | Lieutenant Chauré - Etienne Marey | 36 | 41.7 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 36 | 41.7 | 0.0 |
-| 213702608 | Boyer - Ménilmontant | 36 | 41.7 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 36 | 41.7 | 0.0 |
-| 6512 | Porte de Ménilmontant | 36 | 38.9 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 36 | 38.9 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 37 | 67.6 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 37 | 54.1 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 37 | 48.6 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 37 | 48.6 | 2.7 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 37 | 43.2 | 0.0 |
+| 875078767 | Lieutenant Chauré - Etienne Marey | 37 | 40.5 | 0.0 |
+| 6512 | Porte de Ménilmontant | 37 | 40.5 | 0.0 |
+| 213702608 | Boyer - Ménilmontant | 37 | 40.5 | 0.0 |
+| 20637435296 | Haxo - Darcy | 37 | 40.5 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 37 | 40.5 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -75,3 +75,4 @@
 | 34 | 2026-12-12T10:13:42+00:00 | 1496 | 3.0 | 1.7 | 39.9 | 39.1 | 3.3 | 0.0 | 0 |
 | 35 | 2026-12-12T11:35:27+00:00 | 1496 | 4.6 | 1.6 | 38.9 | 38.1 | 5.3 | 0.0 | 0 |
 | 36 | 2026-12-12T13:00:32+00:00 | 1496 | 3.4 | 1.9 | 39.1 | 38.0 | 7.5 | 0.0 | 0 |
+| 37 | 2026-12-12T14:43:33+00:00 | 1496 | 5.3 | 2.9 | 38.4 | 37.3 | 7.8 | 0.0 | 0 |
