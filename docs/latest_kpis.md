@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-12 08:43 UTC. Number of pipeline runs so far: **33**.*
+*Generated automatically by `src/report.py` on 2026-12-12 10:13 UTC. Number of pipeline runs so far: **34**.*
 
-## Latest run (2026-12-12T08:42:56+00:00)
+## Latest run (2026-12-12T10:13:42+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1496 |
-| KPI 1 - Empty-station rate | 2.5 % |
-| KPI 2 - Full-station rate | 1.8 % |
-| KPI 3 - Fleet availability | 40.7 % |
+| KPI 1 - Empty-station rate | 3.0 % |
+| KPI 2 - Full-station rate | 1.7 % |
+| KPI 3 - Fleet availability | 39.9 % |
 | KPI 4 - E-bike share of parked bikes | 39.1 % |
-| Weather | 1.0 °C, 0.0 mm rain |
+| Weather | 3.3 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 31 | 4.8 | 2.6 |
+| dry | 32 | 4.7 | 2.6 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 33 | 72.7 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 33 | 54.5 | 3.0 |
-| 85123644 | Pyrénées - Ménilmontant | 33 | 48.5 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 33 | 48.5 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 33 | 45.5 | 0.0 |
-| 255207155 | Lassus - Delouvain | 33 | 42.4 | 0.0 |
-| 213702608 | Boyer - Ménilmontant | 33 | 42.4 | 0.0 |
-| 20637435296 | Haxo - Darcy | 33 | 42.4 | 0.0 |
-| 875078767 | Lieutenant Chauré - Etienne Marey | 33 | 39.4 | 0.0 |
-| 6512 | Porte de Ménilmontant | 33 | 39.4 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 34 | 70.6 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 34 | 52.9 | 2.9 |
+| 85123644 | Pyrénées - Ménilmontant | 34 | 50.0 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 34 | 47.1 | 0.0 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 34 | 44.1 | 0.0 |
+| 255207155 | Lassus - Delouvain | 34 | 41.2 | 0.0 |
+| 213702608 | Boyer - Ménilmontant | 34 | 41.2 | 0.0 |
+| 20637435296 | Haxo - Darcy | 34 | 41.2 | 0.0 |
+| 875078767 | Lieutenant Chauré - Etienne Marey | 34 | 38.2 | 0.0 |
+| 6512 | Porte de Ménilmontant | 34 | 38.2 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -72,3 +72,4 @@
 | 31 | 2026-12-12T05:22:33+00:00 | 1496 | 2.5 | 2.3 | 42.1 | 39.9 | 1.9 | 0.0 | 0 |
 | 32 | 2026-12-12T06:52:26+00:00 | 1496 | 2.6 | 1.3 | 41.6 | 39.5 | 0.7 | 0.0 | 0 |
 | 33 | 2026-12-12T08:42:56+00:00 | 1496 | 2.5 | 1.8 | 40.7 | 39.1 | 1.0 | 0.0 | 0 |
+| 34 | 2026-12-12T10:13:42+00:00 | 1496 | 3.0 | 1.7 | 39.9 | 39.1 | 3.3 | 0.0 | 0 |
