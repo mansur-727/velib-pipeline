@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-12 15:55 UTC. Number of pipeline runs so far: **38**.*
+*Generated automatically by `src/report.py` on 2026-12-12 17:00 UTC. Number of pipeline runs so far: **39**.*
 
-## Latest run (2026-12-12T15:55:45+00:00)
+## Latest run (2026-12-12T17:00:38+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1496 |
-| KPI 1 - Empty-station rate | 6.4 % |
-| KPI 2 - Full-station rate | 2.7 % |
-| KPI 3 - Fleet availability | 38.1 % |
-| KPI 4 - E-bike share of parked bikes | 37.3 % |
-| Weather | 7.7 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 4.1 % |
+| KPI 2 - Full-station rate | 2.0 % |
+| KPI 3 - Fleet availability | 37.9 % |
+| KPI 4 - E-bike share of parked bikes | 37.2 % |
+| Weather | 7.3 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 36 | 4.7 | 2.6 |
+| dry | 37 | 4.7 | 2.6 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 38 | 68.4 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 38 | 55.3 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 38 | 50.0 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 38 | 47.4 | 2.6 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 38 | 44.7 | 0.0 |
-| 6512 | Porte de Ménilmontant | 38 | 42.1 | 0.0 |
-| 20637435296 | Haxo - Darcy | 38 | 42.1 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 38 | 42.1 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 38 | 42.1 | 0.0 |
-| 875078767 | Lieutenant Chauré - Etienne Marey | 38 | 39.5 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 39 | 69.2 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 39 | 53.8 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 39 | 51.3 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 39 | 48.7 | 2.6 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 39 | 46.2 | 0.0 |
+| 20637435296 | Haxo - Darcy | 39 | 43.6 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 39 | 43.6 | 0.0 |
+| 6512 | Porte de Ménilmontant | 39 | 41.0 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 39 | 41.0 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 39 | 41.0 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -77,3 +77,4 @@
 | 36 | 2026-12-12T13:00:32+00:00 | 1496 | 3.4 | 1.9 | 39.1 | 38.0 | 7.5 | 0.0 | 0 |
 | 37 | 2026-12-12T14:43:33+00:00 | 1496 | 5.3 | 2.9 | 38.4 | 37.3 | 7.8 | 0.0 | 0 |
 | 38 | 2026-12-12T15:55:45+00:00 | 1496 | 6.4 | 2.7 | 38.1 | 37.3 | 7.7 | 0.0 | 0 |
+| 39 | 2026-12-12T17:00:38+00:00 | 1496 | 4.1 | 2.0 | 37.9 | 37.2 | 7.3 | 0.0 | 0 |
