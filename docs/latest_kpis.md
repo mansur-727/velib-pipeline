@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-12 03:58 UTC. Number of pipeline runs so far: **30**.*
+*Generated automatically by `src/report.py` on 2026-12-12 05:22 UTC. Number of pipeline runs so far: **31**.*
 
-## Latest run (2026-12-12T03:58:12+00:00)
+## Latest run (2026-12-12T05:22:33+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1496 |
 | KPI 1 - Empty-station rate | 2.5 % |
 | KPI 2 - Full-station rate | 2.3 % |
-| KPI 3 - Fleet availability | 41.6 % |
-| KPI 4 - E-bike share of parked bikes | 39.8 % |
-| Weather | 2.7 °C, 0.0 mm rain |
+| KPI 3 - Fleet availability | 42.1 % |
+| KPI 4 - E-bike share of parked bikes | 39.9 % |
+| Weather | 1.9 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 28 | 5.0 | 2.7 |
+| dry | 29 | 4.9 | 2.7 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 30 | 80.0 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 30 | 60.0 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 30 | 53.3 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 30 | 50.0 | 0.0 |
-| 255207155 | Lassus - Delouvain | 30 | 46.7 | 0.0 |
-| 20637435296 | Haxo - Darcy | 30 | 46.7 | 0.0 |
-| 875078767 | Lieutenant Chauré - Etienne Marey | 30 | 43.3 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 30 | 43.3 | 0.0 |
-| 6512 | Porte de Ménilmontant | 30 | 43.3 | 0.0 |
-| 52453 | Le Vau - Maurice Bertaux | 30 | 43.3 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 31 | 77.4 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 31 | 58.1 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 31 | 51.6 | 0.0 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 31 | 48.4 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 31 | 45.2 | 0.0 |
+| 255207155 | Lassus - Delouvain | 31 | 45.2 | 0.0 |
+| 20637435296 | Haxo - Darcy | 31 | 45.2 | 0.0 |
+| 875078767 | Lieutenant Chauré - Etienne Marey | 31 | 41.9 | 0.0 |
+| 6512 | Porte de Ménilmontant | 31 | 41.9 | 0.0 |
+| 52453 | Le Vau - Maurice Bertaux | 31 | 41.9 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -69,3 +69,4 @@
 | 28 | 2026-12-12T00:05:00+00:00 | 1496 | 2.1 | 2.0 | 41.0 | 39.3 | 4.7 | 0.0 | 0 |
 | 29 | 2026-12-12T02:13:48+00:00 | 1496 | 2.5 | 2.1 | 41.2 | 39.7 | 3.5 | 0.0 | 0 |
 | 30 | 2026-12-12T03:58:12+00:00 | 1496 | 2.5 | 2.3 | 41.6 | 39.8 | 2.7 | 0.0 | 0 |
+| 31 | 2026-12-12T05:22:33+00:00 | 1496 | 2.5 | 2.3 | 42.1 | 39.9 | 1.9 | 0.0 | 0 |
