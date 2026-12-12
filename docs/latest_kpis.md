@@ -1,39 +1,39 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-12 19:46 UTC. Number of pipeline runs so far: **41**.*
+*Generated automatically by `src/report.py` on 2026-12-12 20:56 UTC. Number of pipeline runs so far: **42**.*
 
-## Latest run (2026-12-12T19:46:12+00:00)
+## Latest run (2026-12-12T20:56:37+00:00)
 
 | KPI | Value |
 |---|---|
-| Active stations | 1496 |
-| KPI 1 - Empty-station rate | 2.9 % |
-| KPI 2 - Full-station rate | 2.3 % |
-| KPI 3 - Fleet availability | 40.3 % |
-| KPI 4 - E-bike share of parked bikes | 38.6 % |
-| Weather | 7.3 °C, 0.0 mm rain |
+| Active stations | 1500 |
+| KPI 1 - Empty-station rate | 3.2 % |
+| KPI 2 - Full-station rate | 2.7 % |
+| KPI 3 - Fleet availability | 40.4 % |
+| KPI 4 - E-bike share of parked bikes | 38.8 % |
+| Weather | 7.5 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 39 | 4.7 | 2.6 |
+| dry | 40 | 4.6 | 2.6 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 41 | 65.9 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 41 | 51.2 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 41 | 48.8 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 41 | 46.3 | 2.4 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 41 | 43.9 | 0.0 |
-| 20637435296 | Haxo - Darcy | 41 | 43.9 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 41 | 43.9 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 41 | 43.9 | 0.0 |
-| 6512 | Porte de Ménilmontant | 41 | 41.5 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 41 | 39.0 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 42 | 64.3 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 42 | 50.0 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 42 | 47.6 | 0.0 |
+| 20637435296 | Haxo - Darcy | 42 | 45.2 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 42 | 45.2 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 42 | 45.2 | 2.4 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 42 | 42.9 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 42 | 42.9 | 0.0 |
+| 6512 | Porte de Ménilmontant | 42 | 40.5 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 42 | 38.1 | 0.0 |
 
 ## History (last 48 runs)
 
@@ -80,3 +80,4 @@
 | 39 | 2026-12-12T17:00:38+00:00 | 1496 | 4.1 | 2.0 | 37.9 | 37.2 | 7.3 | 0.0 | 0 |
 | 40 | 2026-12-12T18:21:24+00:00 | 1496 | 3.9 | 2.3 | 38.9 | 37.6 | 7.3 | 0.0 | 0 |
 | 41 | 2026-12-12T19:46:12+00:00 | 1496 | 2.9 | 2.3 | 40.3 | 38.6 | 7.3 | 0.0 | 0 |
+| 42 | 2026-12-12T20:56:37+00:00 | 1500 | 3.2 | 2.7 | 40.4 | 38.8 | 7.5 | 0.0 | 0 |
