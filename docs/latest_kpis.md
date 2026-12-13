@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-13 21:56 UTC. Number of pipeline runs so far: **58**.*
+*Generated automatically by `src/report.py` on 2026-12-13 22:59 UTC. Number of pipeline runs so far: **59**.*
 
-## Latest run (2026-12-13T21:56:42+00:00)
+## Latest run (2026-12-13T22:59:43+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1500 |
-| KPI 1 - Empty-station rate | 3.1 % |
+| KPI 1 - Empty-station rate | 2.5 % |
 | KPI 2 - Full-station rate | 2.7 % |
-| KPI 3 - Fleet availability | 41.0 % |
-| KPI 4 - E-bike share of parked bikes | 39.1 % |
-| Weather | 9.2 °C, 0.0 mm rain |
+| KPI 3 - Fleet availability | 41.5 % |
+| KPI 4 - E-bike share of parked bikes | 39.5 % |
+| Weather | 8.9 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 56 | 4.4 | 2.5 |
+| dry | 57 | 4.4 | 2.5 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 58 | 65.5 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 58 | 50.0 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 58 | 46.6 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 58 | 46.6 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 58 | 44.8 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 58 | 43.1 | 1.7 |
-| 1333959209 | Génie - Mozart | 58 | 39.7 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 58 | 37.9 | 0.0 |
-| 20637435296 | Haxo - Darcy | 58 | 37.9 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 58 | 37.9 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 59 | 64.4 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 59 | 49.2 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 59 | 45.8 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 59 | 45.8 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 59 | 44.1 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 59 | 42.4 | 1.7 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 59 | 39.0 | 0.0 |
+| 1333959209 | Génie - Mozart | 59 | 39.0 | 0.0 |
+| 20637435296 | Haxo - Darcy | 59 | 37.3 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 59 | 37.3 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 11 | 2026-12-10T20:22:47+00:00 | 1502 | 2.7 | 2.3 | 40.7 | 39.4 | 10.8 | 0.0 | 0 |
 | 12 | 2026-12-10T21:47:37+00:00 | 1502 | 2.7 | 1.5 | 40.6 | 39.4 | 10.7 | 0.0 | 0 |
 | 13 | 2026-12-10T23:09:20+00:00 | 1502 | 2.4 | 2.3 | 41.1 | 39.7 | 10.5 | 0.0 | 0 |
 | 14 | 2026-12-11T00:35:38+00:00 | 1502 | 3.3 | 2.4 | 41.4 | 39.7 | 10.2 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 56 | 2026-12-13T19:45:41+00:00 | 1500 | 1.7 | 2.3 | 40.1 | 38.5 | 9.1 | 0.0 | 0 |
 | 57 | 2026-12-13T20:48:44+00:00 | 1500 | 2.3 | 1.7 | 40.8 | 39.0 | 9.0 | 0.0 | 0 |
 | 58 | 2026-12-13T21:56:42+00:00 | 1500 | 3.1 | 2.7 | 41.0 | 39.1 | 9.2 | 0.0 | 0 |
+| 59 | 2026-12-13T22:59:43+00:00 | 1500 | 2.5 | 2.7 | 41.5 | 39.5 | 8.9 | 0.0 | 0 |
