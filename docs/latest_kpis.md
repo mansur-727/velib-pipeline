@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-13 10:27 UTC. Number of pipeline runs so far: **49**.*
+*Generated automatically by `src/report.py` on 2026-12-13 11:45 UTC. Number of pipeline runs so far: **50**.*
 
-## Latest run (2026-12-13T10:27:22+00:00)
+## Latest run (2026-12-13T11:45:35+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1500 |
-| KPI 1 - Empty-station rate | 4.3 % |
+| KPI 1 - Empty-station rate | 4.7 % |
 | KPI 2 - Full-station rate | 2.1 % |
-| KPI 3 - Fleet availability | 40.0 % |
-| KPI 4 - E-bike share of parked bikes | 38.6 % |
-| Weather | 11.9 °C, 0.0 mm rain |
+| KPI 3 - Fleet availability | 39.2 % |
+| KPI 4 - E-bike share of parked bikes | 38.0 % |
+| Weather | 12.1 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 47 | 4.4 | 2.5 |
+| dry | 48 | 4.4 | 2.5 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 49 | 65.3 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 49 | 53.1 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 49 | 49.0 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 49 | 46.9 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 49 | 42.9 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 49 | 42.9 | 2.0 |
-| 20637435296 | Haxo - Darcy | 49 | 40.8 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 49 | 38.8 | 0.0 |
-| 255207155 | Lassus - Delouvain | 49 | 36.7 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 49 | 36.7 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 50 | 64.0 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 50 | 54.0 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 50 | 50.0 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 50 | 48.0 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 50 | 42.0 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 50 | 42.0 | 2.0 |
+| 20637435296 | Haxo - Darcy | 50 | 40.0 | 0.0 |
+| 1333959209 | Génie - Mozart | 50 | 38.0 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 50 | 38.0 | 0.0 |
+| 255207155 | Lassus - Delouvain | 50 | 36.0 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 2 | 2026-12-10T11:57:18+00:00 | 1502 | 8.6 | 4.4 | 40.8 | 39.2 | 11.7 | 0.0 | 0 |
 | 3 | 2026-12-10T12:18:31+00:00 | 1502 | 8.7 | 3.5 | 40.8 | 39.2 | 11.5 | 0.0 | 0 |
 | 4 | 2026-12-10T12:40:25+00:00 | 1502 | 7.1 | 3.6 | 40.7 | 38.9 | 11.6 | 0.0 | 0 |
 | 5 | 2026-12-10T13:00:18+00:00 | 1502 | 7.5 | 3.7 | 40.8 | 38.9 | 11.9 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 47 | 2026-12-13T06:59:25+00:00 | 1500 | 2.9 | 2.3 | 41.6 | 39.6 | 11.3 | 0.0 | 0 |
 | 48 | 2026-12-13T08:58:19+00:00 | 1500 | 3.1 | 2.6 | 40.8 | 39.1 | 11.6 | 0.0 | 0 |
 | 49 | 2026-12-13T10:27:22+00:00 | 1500 | 4.3 | 2.1 | 40.0 | 38.6 | 11.9 | 0.0 | 0 |
+| 50 | 2026-12-13T11:45:35+00:00 | 1500 | 4.7 | 2.1 | 39.2 | 38.0 | 12.1 | 0.0 | 0 |
