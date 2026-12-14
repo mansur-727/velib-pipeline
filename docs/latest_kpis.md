@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-14 13:28 UTC. Number of pipeline runs so far: **67**.*
+*Generated automatically by `src/report.py` on 2026-12-14 14:50 UTC. Number of pipeline runs so far: **68**.*
 
-## Latest run (2026-12-14T13:28:32+00:00)
+## Latest run (2026-12-14T14:50:29+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 9.3 % |
-| KPI 2 - Full-station rate | 6.4 % |
-| KPI 3 - Fleet availability | 40.4 % |
-| KPI 4 - E-bike share of parked bikes | 38.7 % |
-| Weather | 11.5 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 8.2 % |
+| KPI 2 - Full-station rate | 5.3 % |
+| KPI 3 - Fleet availability | 40.0 % |
+| KPI 4 - E-bike share of parked bikes | 38.0 % |
+| Weather | 11.7 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 65 | 4.6 | 2.7 |
+| dry | 66 | 4.6 | 2.8 |
 | rain | 2 | 3.8 | 2.0 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 67 | 68.7 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 67 | 46.3 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 67 | 46.3 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 67 | 44.8 | 1.5 |
-| 85123644 | Pyrénées - Ménilmontant | 67 | 41.8 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 67 | 41.8 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 67 | 40.3 | 0.0 |
-| 255207155 | Lassus - Delouvain | 67 | 37.3 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 67 | 37.3 | 0.0 |
-| 20637435296 | Haxo - Darcy | 67 | 37.3 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 68 | 69.1 | 0.0 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 68 | 47.1 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 68 | 47.1 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 68 | 45.6 | 1.5 |
+| 85123644 | Pyrénées - Ménilmontant | 68 | 42.6 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 68 | 42.6 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 68 | 39.7 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 68 | 38.2 | 0.0 |
+| 20637435296 | Haxo - Darcy | 68 | 38.2 | 0.0 |
+| 255207155 | Lassus - Delouvain | 68 | 36.8 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 20 | 2026-12-11T12:19:06+00:00 | 1502 | 6.8 | 1.9 | 40.1 | 38.5 | 9.1 | 0.0 | 0 |
 | 21 | 2026-12-11T14:13:11+00:00 | 1502 | 5.8 | 2.4 | 40.4 | 38.7 | 8.8 | 0.0 | 0 |
 | 22 | 2026-12-11T15:58:05+00:00 | 1502 | 6.1 | 2.4 | 39.4 | 37.7 | 8.1 | 0.0 | 0 |
 | 23 | 2026-12-11T17:25:57+00:00 | 1502 | 5.0 | 1.5 | 36.8 | 35.9 | 7.9 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 65 | 2026-12-14T10:36:51+00:00 | 1502 | 11.7 | 6.9 | 40.5 | 38.8 | 9.7 | 0.0 | 0 |
 | 66 | 2026-12-14T12:34:24+00:00 | 1502 | 8.7 | 5.3 | 40.0 | 38.5 | 11.1 | 0.0 | 0 |
 | 67 | 2026-12-14T13:28:32+00:00 | 1502 | 9.3 | 6.4 | 40.4 | 38.7 | 11.5 | 0.0 | 0 |
+| 68 | 2026-12-14T14:50:29+00:00 | 1502 | 8.2 | 5.3 | 40.0 | 38.0 | 11.7 | 0.0 | 0 |
