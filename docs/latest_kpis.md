@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-17 19:15 UTC. Number of pipeline runs so far: **133**.*
+*Generated automatically by `src/report.py` on 2026-12-17 19:59 UTC. Number of pipeline runs so far: **134**.*
 
-## Latest run (2026-12-17T19:15:37+00:00)
+## Latest run (2026-12-17T19:59:11+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 3.4 % |
-| KPI 2 - Full-station rate | 3.2 % |
-| KPI 3 - Fleet availability | 37.9 % |
-| KPI 4 - E-bike share of parked bikes | 36.6 % |
-| Weather | 10.4 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 3.1 % |
+| KPI 2 - Full-station rate | 3.3 % |
+| KPI 3 - Fleet availability | 38.9 % |
+| KPI 4 - E-bike share of parked bikes | 37.6 % |
+| Weather | 10.2 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 129 | 4.9 | 2.8 |
+| dry | 130 | 4.9 | 2.8 |
 | rain | 4 | 3.5 | 3.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 133 | 82.7 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 133 | 41.4 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 133 | 39.1 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 133 | 38.3 | 0.0 |
-| 491932748 | Porte des Lilas - Faidherbe | 133 | 36.8 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 133 | 36.8 | 0.8 |
-| 2515686699 | Borrégo - Gambetta | 133 | 36.1 | 0.0 |
-| 255207155 | Lassus - Delouvain | 133 | 35.3 | 0.0 |
-| 221047138 | Pierre et Marie Curie - Julien Grimau | 133 | 35.3 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 133 | 34.6 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 134 | 82.8 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 134 | 41.0 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 134 | 38.8 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 134 | 38.1 | 0.0 |
+| 491932748 | Porte des Lilas - Faidherbe | 134 | 36.6 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 134 | 36.6 | 0.7 |
+| 2515686699 | Borrégo - Gambetta | 134 | 35.8 | 0.0 |
+| 255207155 | Lassus - Delouvain | 134 | 35.1 | 0.0 |
+| 221047138 | Pierre et Marie Curie - Julien Grimau | 134 | 35.1 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 134 | 35.1 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 86 | 2026-12-15T22:04:05+00:00 | 1503 | 3.1 | 1.5 | 39.8 | 38.2 | 10.7 | 0.0 | 0 |
 | 87 | 2026-12-15T23:45:27+00:00 | 1503 | 2.9 | 2.5 | 41.3 | 39.0 | 10.6 | 0.0 | 0 |
 | 88 | 2026-12-16T00:58:21+00:00 | 1503 | 3.6 | 3.1 | 41.6 | 39.3 | 10.3 | 0.0 | 0 |
 | 89 | 2026-12-16T01:58:45+00:00 | 1503 | 3.1 | 3.7 | 42.0 | 39.7 | 10.1 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 131 | 2026-12-17T17:28:08+00:00 | 1502 | 6.4 | 1.6 | 36.4 | 34.6 | 10.5 | 0.0 | 0 |
 | 132 | 2026-12-17T18:04:35+00:00 | 1502 | 5.9 | 1.7 | 35.9 | 35.1 | 10.5 | 0.0 | 0 |
 | 133 | 2026-12-17T19:15:37+00:00 | 1502 | 3.4 | 3.2 | 37.9 | 36.6 | 10.4 | 0.0 | 0 |
+| 134 | 2026-12-17T19:59:11+00:00 | 1502 | 3.1 | 3.3 | 38.9 | 37.6 | 10.2 | 0.0 | 0 |
