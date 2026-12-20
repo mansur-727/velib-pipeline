@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-20 01:40 UTC. Number of pipeline runs so far: **201**.*
+*Generated automatically by `src/report.py` on 2026-12-20 02:31 UTC. Number of pipeline runs so far: **202**.*
 
-## Latest run (2026-12-20T01:40:53+00:00)
+## Latest run (2026-12-20T02:31:40+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1393 |
 | KPI 1 - Empty-station rate | 3.2 % |
 | KPI 2 - Full-station rate | 2.4 % |
-| KPI 3 - Fleet availability | 37.9 % |
-| KPI 4 - E-bike share of parked bikes | 35.3 % |
-| Weather | 9.4 °C, 1.1 mm rain |
+| KPI 3 - Fleet availability | 38.3 % |
+| KPI 4 - E-bike share of parked bikes | 35.6 % |
+| Weather | 9.2 °C, 0.1 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
 | dry | 187 | 4.9 | 2.6 |
-| rain | 14 | 3.4 | 2.9 |
+| rain | 15 | 3.4 | 2.9 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 201 | 69.2 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 201 | 40.3 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 201 | 38.8 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 201 | 37.8 | 0.5 |
-| 255207155 | Lassus - Delouvain | 201 | 37.3 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 201 | 36.3 | 0.0 |
-| 85123644 | Pyrénées - Ménilmontant | 201 | 33.3 | 0.0 |
-| 52453 | Le Vau - Maurice Bertaux | 201 | 31.3 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 201 | 31.3 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 201 | 30.8 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 202 | 68.8 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 202 | 40.1 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 202 | 39.1 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 202 | 38.1 | 0.5 |
+| 255207155 | Lassus - Delouvain | 202 | 37.6 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 202 | 36.1 | 0.0 |
+| 85123644 | Pyrénées - Ménilmontant | 202 | 33.7 | 0.0 |
+| 52453 | Le Vau - Maurice Bertaux | 202 | 31.7 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 202 | 31.2 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 202 | 31.2 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 154 | 2026-12-18T14:39:32+00:00 | 1398 | 6.5 | 1.5 | 37.1 | 34.4 | 10.8 | 0.0 | 0 |
 | 155 | 2026-12-18T15:32:09+00:00 | 1398 | 6.2 | 1.4 | 36.6 | 33.8 | 10.5 | 0.0 | 0 |
 | 156 | 2026-12-18T16:29:23+00:00 | 1398 | 6.3 | 1.1 | 34.8 | 32.9 | 10.2 | 0.0 | 0 |
 | 157 | 2026-12-18T17:09:34+00:00 | 1398 | 6.4 | 1.1 | 33.9 | 32.3 | 10.0 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 199 | 2026-12-19T23:54:31+00:00 | 1393 | 2.9 | 1.4 | 36.9 | 34.3 | 9.3 | 0.0 | 0 |
 | 200 | 2026-12-20T00:34:34+00:00 | 1393 | 2.6 | 1.8 | 37.4 | 34.8 | 9.4 | 0.1 | 1 |
 | 201 | 2026-12-20T01:40:53+00:00 | 1393 | 3.2 | 2.4 | 37.9 | 35.3 | 9.4 | 1.1 | 1 |
+| 202 | 2026-12-20T02:31:40+00:00 | 1393 | 3.2 | 2.4 | 38.3 | 35.6 | 9.2 | 0.1 | 1 |
