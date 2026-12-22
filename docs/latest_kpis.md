@@ -1,15 +1,15 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-22 21:28 UTC. Number of pipeline runs so far: **270**.*
+*Generated automatically by `src/report.py` on 2026-12-22 22:11 UTC. Number of pipeline runs so far: **271**.*
 
-## Latest run (2026-12-22T21:28:28+00:00)
+## Latest run (2026-12-22T22:11:09+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 2.5 % |
-| KPI 2 - Full-station rate | 1.7 % |
-| KPI 3 - Fleet availability | 41.4 % |
+| KPI 1 - Empty-station rate | 2.1 % |
+| KPI 2 - Full-station rate | 1.5 % |
+| KPI 3 - Fleet availability | 41.5 % |
 | KPI 4 - E-bike share of parked bikes | 39.4 % |
 | Weather | 6.2 °C, 0.0 mm rain |
 
@@ -17,29 +17,28 @@
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 235 | 4.9 | 2.7 |
+| dry | 236 | 4.8 | 2.7 |
 | rain | 35 | 3.2 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 270 | 64.1 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 270 | 37.4 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 270 | 37.0 | 0.0 |
-| 255207155 | Lassus - Delouvain | 270 | 36.7 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 270 | 34.8 | 0.0 |
-| 20637435296 | Haxo - Darcy | 270 | 34.4 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 270 | 33.3 | 0.0 |
-| 1333959209 | Génie - Mozart | 270 | 32.6 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 270 | 32.2 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 270 | 32.2 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 271 | 63.8 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 271 | 37.3 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 271 | 37.3 | 0.0 |
+| 255207155 | Lassus - Delouvain | 271 | 36.9 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 271 | 35.1 | 0.0 |
+| 20637435296 | Haxo - Darcy | 271 | 34.3 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 271 | 33.2 | 0.0 |
+| 1333959209 | Génie - Mozart | 271 | 32.5 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 271 | 32.1 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 271 | 32.1 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 223 | 2026-12-20T20:52:10+00:00 | 1502 | 2.9 | 1.8 | 40.8 | 38.8 | 8.7 | 0.2 | 1 |
 | 224 | 2026-12-20T21:39:53+00:00 | 1502 | 2.9 | 1.7 | 41.1 | 39.1 | 8.5 | 0.3 | 1 |
 | 225 | 2026-12-20T22:37:08+00:00 | 1502 | 2.8 | 1.5 | 41.1 | 39.2 | 8.7 | 0.0 | 0 |
 | 226 | 2026-12-20T23:32:48+00:00 | 1502 | 2.4 | 1.5 | 41.5 | 39.4 | 8.9 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 268 | 2026-12-22T19:43:49+00:00 | 1502 | 2.7 | 1.9 | 40.3 | 38.4 | 6.9 | 0.0 | 0 |
 | 269 | 2026-12-22T20:35:55+00:00 | 1502 | 2.4 | 2.2 | 41.0 | 38.9 | 6.4 | 0.0 | 0 |
 | 270 | 2026-12-22T21:28:28+00:00 | 1502 | 2.5 | 1.7 | 41.4 | 39.4 | 6.2 | 0.0 | 0 |
+| 271 | 2026-12-22T22:11:09+00:00 | 1502 | 2.1 | 1.5 | 41.5 | 39.4 | 6.2 | 0.0 | 0 |
