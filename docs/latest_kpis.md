@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-22 04:43 UTC. Number of pipeline runs so far: **253**.*
+*Generated automatically by `src/report.py` on 2026-12-22 05:42 UTC. Number of pipeline runs so far: **254**.*
 
-## Latest run (2026-12-22T04:43:32+00:00)
+## Latest run (2026-12-22T05:42:53+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 1.5 % |
-| KPI 2 - Full-station rate | 0.9 % |
+| KPI 1 - Empty-station rate | 1.9 % |
+| KPI 2 - Full-station rate | 1.0 % |
 | KPI 3 - Fleet availability | 42.5 % |
 | KPI 4 - E-bike share of parked bikes | 39.8 % |
-| Weather | 8.2 °C, 0.8 mm rain |
+| Weather | 8.3 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 218 | 4.8 | 2.6 |
+| dry | 219 | 4.8 | 2.6 |
 | rain | 35 | 3.2 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 253 | 64.8 | 0.0 |
-| 255207155 | Lassus - Delouvain | 253 | 37.9 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 253 | 36.0 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 253 | 36.0 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 253 | 33.2 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 253 | 32.8 | 0.0 |
-| 20637435296 | Haxo - Darcy | 253 | 32.8 | 0.0 |
-| 245187072 | Louis Lumière - Porte de Bagnolet | 253 | 32.4 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 253 | 31.6 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 253 | 31.6 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 254 | 64.6 | 0.0 |
+| 255207155 | Lassus - Delouvain | 254 | 37.8 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 254 | 35.8 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 254 | 35.8 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 254 | 33.1 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 254 | 33.1 | 0.0 |
+| 20637435296 | Haxo - Darcy | 254 | 32.7 | 0.0 |
+| 245187072 | Louis Lumière - Porte de Bagnolet | 254 | 32.3 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 254 | 31.5 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 254 | 31.5 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 206 | 2026-12-20T06:03:44+00:00 | 1393 | 2.7 | 1.8 | 39.0 | 36.1 | 8.4 | 0.0 | 0 |
 | 207 | 2026-12-20T07:27:23+00:00 | 1448 | 2.9 | 3.8 | 40.0 | 37.7 | 8.6 | 0.0 | 0 |
 | 208 | 2026-12-20T08:12:05+00:00 | 1500 | 3.9 | 3.9 | 40.1 | 38.5 | 8.7 | 0.0 | 0 |
 | 209 | 2026-12-20T09:05:21+00:00 | 1500 | 3.9 | 3.6 | 39.6 | 38.2 | 8.4 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 251 | 2026-12-22T02:44:52+00:00 | 1502 | 1.8 | 1.0 | 42.6 | 40.0 | 7.8 | 0.1 | 1 |
 | 252 | 2026-12-22T03:42:40+00:00 | 1502 | 1.6 | 0.8 | 42.7 | 39.9 | 7.9 | 0.0 | 0 |
 | 253 | 2026-12-22T04:43:32+00:00 | 1502 | 1.5 | 0.9 | 42.5 | 39.8 | 8.2 | 0.8 | 1 |
+| 254 | 2026-12-22T05:42:53+00:00 | 1502 | 1.9 | 1.0 | 42.5 | 39.8 | 8.3 | 0.0 | 0 |
