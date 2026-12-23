@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-23 14:44 UTC. Number of pipeline runs so far: **288**.*
+*Generated automatically by `src/report.py` on 2026-12-23 15:40 UTC. Number of pipeline runs so far: **289**.*
 
-## Latest run (2026-12-23T14:44:51+00:00)
+## Latest run (2026-12-23T15:40:41+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1503 |
-| KPI 1 - Empty-station rate | 6.3 % |
-| KPI 2 - Full-station rate | 3.7 % |
-| KPI 3 - Fleet availability | 40.7 % |
-| KPI 4 - E-bike share of parked bikes | 38.3 % |
+| KPI 1 - Empty-station rate | 7.9 % |
+| KPI 2 - Full-station rate | 2.9 % |
+| KPI 3 - Fleet availability | 40.1 % |
+| KPI 4 - E-bike share of parked bikes | 37.8 % |
 | Weather | 10.1 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 253 | 4.8 | 2.6 |
+| dry | 254 | 4.8 | 2.6 |
 | rain | 35 | 3.2 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 288 | 60.8 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 288 | 37.5 | 0.0 |
-| 255207155 | Lassus - Delouvain | 288 | 36.8 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 288 | 35.1 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 288 | 33.0 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 288 | 33.0 | 0.0 |
-| 20637435296 | Haxo - Darcy | 288 | 32.3 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 288 | 31.6 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 288 | 31.3 | 0.0 |
-| 1333959209 | Génie - Mozart | 288 | 30.6 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 289 | 60.9 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 289 | 37.7 | 0.0 |
+| 255207155 | Lassus - Delouvain | 289 | 37.0 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 289 | 34.9 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 289 | 33.2 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 289 | 32.9 | 0.0 |
+| 20637435296 | Haxo - Darcy | 289 | 32.2 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 289 | 31.5 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 289 | 31.1 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 289 | 30.8 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 241 | 2026-12-21T16:39:59+00:00 | 1502 | 6.3 | 2.4 | 39.0 | 37.0 | 8.5 | 0.0 | 0 |
 | 242 | 2026-12-21T17:34:17+00:00 | 1502 | 4.5 | 2.5 | 38.5 | 36.9 | 8.1 | 0.1 | 1 |
 | 243 | 2026-12-21T18:38:47+00:00 | 1502 | 3.7 | 2.7 | 39.6 | 37.8 | 7.8 | 0.1 | 1 |
 | 244 | 2026-12-21T19:38:01+00:00 | 1502 | 2.9 | 2.5 | 40.8 | 38.6 | 7.7 | 0.1 | 1 |
@@ -87,3 +86,4 @@
 | 286 | 2026-12-23T12:45:50+00:00 | 1503 | 5.3 | 3.0 | 41.3 | 38.9 | 9.6 | 0.0 | 0 |
 | 287 | 2026-12-23T13:52:27+00:00 | 1503 | 5.1 | 2.6 | 41.1 | 38.7 | 9.9 | 0.0 | 0 |
 | 288 | 2026-12-23T14:44:51+00:00 | 1503 | 6.3 | 3.7 | 40.7 | 38.3 | 10.1 | 0.0 | 0 |
+| 289 | 2026-12-23T15:40:41+00:00 | 1503 | 7.9 | 2.9 | 40.1 | 37.8 | 10.1 | 0.0 | 0 |
