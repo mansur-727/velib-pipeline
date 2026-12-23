@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-23 19:40 UTC. Number of pipeline runs so far: **293**.*
+*Generated automatically by `src/report.py` on 2026-12-23 20:31 UTC. Number of pipeline runs so far: **294**.*
 
-## Latest run (2026-12-23T19:40:47+00:00)
+## Latest run (2026-12-23T20:31:14+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1503 |
-| KPI 1 - Empty-station rate | 2.9 % |
+| KPI 1 - Empty-station rate | 2.7 % |
 | KPI 2 - Full-station rate | 2.5 % |
-| KPI 3 - Fleet availability | 40.9 % |
-| KPI 4 - E-bike share of parked bikes | 38.6 % |
+| KPI 3 - Fleet availability | 41.4 % |
+| KPI 4 - E-bike share of parked bikes | 39.1 % |
 | Weather | 9.0 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 258 | 4.8 | 2.6 |
+| dry | 259 | 4.8 | 2.6 |
 | rain | 35 | 3.2 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 293 | 60.4 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 293 | 38.2 | 0.0 |
-| 255207155 | Lassus - Delouvain | 293 | 36.5 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 293 | 34.5 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 293 | 32.8 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 293 | 32.4 | 0.0 |
-| 20637435296 | Haxo - Darcy | 293 | 32.4 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 293 | 32.1 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 293 | 31.4 | 0.0 |
-| 208795867 | Ambroise Rendu - Porte Brunet | 293 | 30.7 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 294 | 60.2 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 294 | 38.4 | 0.0 |
+| 255207155 | Lassus - Delouvain | 294 | 36.4 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 294 | 34.4 | 0.0 |
+| 20637435296 | Haxo - Darcy | 294 | 32.7 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 294 | 32.7 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 294 | 32.3 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 294 | 32.3 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 294 | 31.6 | 0.0 |
+| 208795867 | Ambroise Rendu - Porte Brunet | 294 | 30.6 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 246 | 2026-12-21T21:32:16+00:00 | 1502 | 2.5 | 1.3 | 41.8 | 39.6 | 7.5 | 0.2 | 1 |
 | 247 | 2026-12-21T22:31:18+00:00 | 1502 | 2.3 | 1.1 | 42.0 | 39.7 | 7.5 | 0.5 | 1 |
 | 248 | 2026-12-21T23:28:14+00:00 | 1502 | 1.9 | 0.9 | 42.2 | 39.8 | 7.6 | 0.8 | 1 |
 | 249 | 2026-12-22T00:03:53+00:00 | 1502 | 1.8 | 1.0 | 42.3 | 39.8 | 7.6 | 0.3 | 1 |
@@ -87,3 +86,4 @@
 | 291 | 2026-12-23T17:38:50+00:00 | 1503 | 5.3 | 3.3 | 39.1 | 37.2 | 9.5 | 0.0 | 0 |
 | 292 | 2026-12-23T18:40:53+00:00 | 1503 | 4.5 | 3.0 | 39.7 | 37.7 | 9.4 | 0.0 | 0 |
 | 293 | 2026-12-23T19:40:47+00:00 | 1503 | 2.9 | 2.5 | 40.9 | 38.6 | 9.0 | 0.0 | 0 |
+| 294 | 2026-12-23T20:31:14+00:00 | 1503 | 2.7 | 2.5 | 41.4 | 39.1 | 9.0 | 0.0 | 0 |
