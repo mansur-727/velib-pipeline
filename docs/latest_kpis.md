@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-24 15:40 UTC. Number of pipeline runs so far: **313**.*
+*Generated automatically by `src/report.py` on 2026-12-24 16:40 UTC. Number of pipeline runs so far: **314**.*
 
-## Latest run (2026-12-24T15:40:30+00:00)
+## Latest run (2026-12-24T16:40:04+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1503 |
-| KPI 1 - Empty-station rate | 5.1 % |
-| KPI 2 - Full-station rate | 3.7 % |
-| KPI 3 - Fleet availability | 40.8 % |
+| KPI 1 - Empty-station rate | 3.9 % |
+| KPI 2 - Full-station rate | 3.6 % |
+| KPI 3 - Fleet availability | 40.9 % |
 | KPI 4 - E-bike share of parked bikes | 38.3 % |
-| Weather | 10.5 °C, 0.0 mm rain |
+| Weather | 9.9 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 278 | 4.7 | 2.6 |
+| dry | 279 | 4.6 | 2.6 |
 | rain | 35 | 3.2 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 313 | 56.5 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 313 | 38.7 | 0.0 |
-| 20637435296 | Haxo - Darcy | 313 | 34.5 | 0.0 |
-| 255207155 | Lassus - Delouvain | 313 | 34.2 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 313 | 33.9 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 313 | 32.3 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 313 | 31.9 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 313 | 30.4 | 0.0 |
-| 52453 | Le Vau - Maurice Bertaux | 313 | 29.7 | 0.0 |
-| 13372702 | Saint-Fargeau - Mortier | 313 | 29.7 | 0.3 |
+| 17261310217 | Saint-Germain - Verdun | 314 | 56.4 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 314 | 38.5 | 0.0 |
+| 20637435296 | Haxo - Darcy | 314 | 34.7 | 0.0 |
+| 255207155 | Lassus - Delouvain | 314 | 34.1 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 314 | 33.8 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 314 | 32.2 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 314 | 32.2 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 314 | 30.6 | 0.0 |
+| 13372702 | Saint-Fargeau - Mortier | 314 | 29.9 | 0.3 |
+| 52453 | Le Vau - Maurice Bertaux | 314 | 29.6 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 266 | 2026-12-22T17:37:20+00:00 | 1502 | 5.9 | 2.6 | 37.8 | 36.4 | 8.0 | 0.0 | 0 |
 | 267 | 2026-12-22T18:39:36+00:00 | 1502 | 3.5 | 2.5 | 39.0 | 37.3 | 7.4 | 0.0 | 0 |
 | 268 | 2026-12-22T19:43:49+00:00 | 1502 | 2.7 | 1.9 | 40.3 | 38.4 | 6.9 | 0.0 | 0 |
 | 269 | 2026-12-22T20:35:55+00:00 | 1502 | 2.4 | 2.2 | 41.0 | 38.9 | 6.4 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 311 | 2026-12-24T13:52:31+00:00 | 1503 | 3.6 | 3.8 | 41.3 | 38.8 | 10.4 | 0.0 | 0 |
 | 312 | 2026-12-24T14:43:15+00:00 | 1503 | 4.4 | 3.9 | 41.2 | 38.7 | 10.5 | 0.0 | 0 |
 | 313 | 2026-12-24T15:40:30+00:00 | 1503 | 5.1 | 3.7 | 40.8 | 38.3 | 10.5 | 0.0 | 0 |
+| 314 | 2026-12-24T16:40:04+00:00 | 1503 | 3.9 | 3.6 | 40.9 | 38.3 | 9.9 | 0.0 | 0 |
