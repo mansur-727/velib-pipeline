@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-26 10:07 UTC. Number of pipeline runs so far: **358**.*
+*Generated automatically by `src/report.py` on 2026-12-26 10:59 UTC. Number of pipeline runs so far: **359**.*
 
-## Latest run (2026-12-26T10:07:37+00:00)
+## Latest run (2026-12-26T10:59:23+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1503 |
 | KPI 1 - Empty-station rate | 1.7 % |
-| KPI 2 - Full-station rate | 2.3 % |
-| KPI 3 - Fleet availability | 42.7 % |
-| KPI 4 - E-bike share of parked bikes | 39.9 % |
+| KPI 2 - Full-station rate | 2.4 % |
+| KPI 3 - Fleet availability | 42.4 % |
+| KPI 4 - E-bike share of parked bikes | 39.6 % |
 | Weather | 10.3 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 323 | 4.3 | 2.6 |
+| dry | 324 | 4.3 | 2.6 |
 | rain | 35 | 3.2 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 358 | 49.4 | 0.0 |
-| 129086648 | Ceinture du Lac Inferieure - Saint-Cloud | 358 | 36.3 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 358 | 34.9 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 358 | 33.2 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 358 | 31.8 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 358 | 31.6 | 0.0 |
-| 255207155 | Lassus - Delouvain | 358 | 30.4 | 0.0 |
-| 20637435296 | Haxo - Darcy | 358 | 30.4 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 358 | 29.6 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 358 | 29.6 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 359 | 49.3 | 0.0 |
+| 129086648 | Ceinture du Lac Inferieure - Saint-Cloud | 359 | 36.5 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 359 | 34.8 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 359 | 33.1 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 359 | 31.8 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 359 | 31.8 | 0.0 |
+| 255207155 | Lassus - Delouvain | 359 | 30.4 | 0.0 |
+| 20637435296 | Haxo - Darcy | 359 | 30.4 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 359 | 29.8 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 359 | 29.5 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 311 | 2026-12-24T13:52:31+00:00 | 1503 | 3.6 | 3.8 | 41.3 | 38.8 | 10.4 | 0.0 | 0 |
 | 312 | 2026-12-24T14:43:15+00:00 | 1503 | 4.4 | 3.9 | 41.2 | 38.7 | 10.5 | 0.0 | 0 |
 | 313 | 2026-12-24T15:40:30+00:00 | 1503 | 5.1 | 3.7 | 40.8 | 38.3 | 10.5 | 0.0 | 0 |
 | 314 | 2026-12-24T16:40:04+00:00 | 1503 | 3.9 | 3.6 | 40.9 | 38.3 | 9.9 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 356 | 2026-12-26T08:36:24+00:00 | 1503 | 2.2 | 2.1 | 43.0 | 40.1 | 10.2 | 0.0 | 0 |
 | 357 | 2026-12-26T09:29:19+00:00 | 1503 | 2.2 | 1.9 | 42.8 | 40.0 | 10.4 | 0.0 | 0 |
 | 358 | 2026-12-26T10:07:37+00:00 | 1503 | 1.7 | 2.3 | 42.7 | 39.9 | 10.3 | 0.0 | 0 |
+| 359 | 2026-12-26T10:59:23+00:00 | 1503 | 1.7 | 2.4 | 42.4 | 39.6 | 10.3 | 0.0 | 0 |
