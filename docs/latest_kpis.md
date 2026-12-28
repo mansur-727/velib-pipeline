@@ -1,45 +1,44 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-28 22:32 UTC. Number of pipeline runs so far: **426**.*
+*Generated automatically by `src/report.py` on 2026-12-28 23:33 UTC. Number of pipeline runs so far: **427**.*
 
-## Latest run (2026-12-28T22:32:48+00:00)
+## Latest run (2026-12-28T23:33:02+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1503 |
-| KPI 1 - Empty-station rate | 1.5 % |
-| KPI 2 - Full-station rate | 1.2 % |
-| KPI 3 - Fleet availability | 41.9 % |
+| KPI 1 - Empty-station rate | 1.7 % |
+| KPI 2 - Full-station rate | 0.5 % |
+| KPI 3 - Fleet availability | 42.1 % |
 | KPI 4 - E-bike share of parked bikes | 38.8 % |
-| Weather | 9.6 °C, 0.0 mm rain |
+| Weather | 9.1 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 382 | 3.9 | 2.4 |
+| dry | 383 | 3.9 | 2.4 |
 | rain | 44 | 2.9 | 2.3 |
 
 ## Top 10 stations that are empty most often
 
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
-| 17261310217 | Saint-Germain - Verdun | 426 | 44.4 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 426 | 35.0 | 0.0 |
-| 20637435296 | Haxo - Darcy | 426 | 32.4 | 0.0 |
-| 129086648 | Ceinture du Lac Inferieure - Saint-Cloud | 426 | 31.0 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 426 | 30.5 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 426 | 30.5 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 426 | 29.1 | 0.0 |
-| 1333959209 | Génie - Mozart | 426 | 27.9 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 426 | 27.2 | 0.0 |
-| 20636823021 | Tourlaque - Damrémont | 426 | 25.8 | 0.0 |
+| 17261310217 | Saint-Germain - Verdun | 427 | 44.3 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 427 | 34.9 | 0.0 |
+| 20637435296 | Haxo - Darcy | 427 | 32.3 | 0.0 |
+| 129086648 | Ceinture du Lac Inferieure - Saint-Cloud | 427 | 30.9 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 427 | 30.7 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 427 | 30.4 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 427 | 29.0 | 0.0 |
+| 1333959209 | Génie - Mozart | 427 | 27.9 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 427 | 27.2 | 0.0 |
+| 20636823021 | Tourlaque - Damrémont | 427 | 25.8 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 379 | 2026-12-27T02:40:53+00:00 | 1503 | 0.9 | 1.0 | 42.7 | 39.8 | 8.5 | 0.0 | 0 |
 | 380 | 2026-12-27T03:42:22+00:00 | 1503 | 1.1 | 1.2 | 42.7 | 39.7 | 8.3 | 0.0 | 0 |
 | 381 | 2026-12-27T04:42:35+00:00 | 1503 | 1.1 | 1.5 | 43.0 | 39.8 | 8.4 | 0.0 | 0 |
 | 382 | 2026-12-27T05:37:44+00:00 | 1503 | 1.0 | 1.5 | 43.0 | 39.7 | 8.3 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 424 | 2026-12-28T20:31:11+00:00 | 1503 | 1.5 | 2.3 | 41.7 | 38.5 | 10.1 | 0.0 | 0 |
 | 425 | 2026-12-28T21:31:16+00:00 | 1503 | 1.3 | 1.1 | 41.7 | 38.6 | 9.9 | 0.0 | 0 |
 | 426 | 2026-12-28T22:32:48+00:00 | 1503 | 1.5 | 1.2 | 41.9 | 38.8 | 9.6 | 0.0 | 0 |
+| 427 | 2026-12-28T23:33:02+00:00 | 1503 | 1.7 | 0.5 | 42.1 | 38.8 | 9.1 | 0.0 | 0 |
