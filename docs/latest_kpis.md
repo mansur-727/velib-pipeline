@@ -1,23 +1,23 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2026-12-31 09:16 UTC. Number of pipeline runs so far: **480**.*
+*Generated automatically by `src/report.py` on 2026-12-31 10:15 UTC. Number of pipeline runs so far: **481**.*
 
-## Latest run (2026-12-31T09:16:07+00:00)
+## Latest run (2026-12-31T10:15:34+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1466 |
-| KPI 1 - Empty-station rate | 2.9 % |
-| KPI 2 - Full-station rate | 2.2 % |
-| KPI 3 - Fleet availability | 42.9 % |
-| KPI 4 - E-bike share of parked bikes | 39.1 % |
-| Weather | 5.8 °C, 0.0 mm rain |
+| KPI 1 - Empty-station rate | 3.4 % |
+| KPI 2 - Full-station rate | 2.4 % |
+| KPI 3 - Fleet availability | 42.7 % |
+| KPI 4 - E-bike share of parked bikes | 38.9 % |
+| Weather | 6.3 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 425 | 3.7 | 2.3 |
+| dry | 426 | 3.7 | 2.3 |
 | rain | 55 | 2.8 | 2.2 |
 
 ## Top 10 stations that are empty most often
@@ -25,21 +25,20 @@
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
 | 17261310217 | Saint-Germain - Verdun | 428 | 44.2 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 480 | 33.3 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 480 | 30.0 | 0.0 |
-| 20637435296 | Haxo - Darcy | 480 | 30.0 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 480 | 28.8 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 480 | 27.7 | 0.0 |
-| 129086648 | Ceinture du Lac Inferieure - Saint-Cloud | 480 | 27.5 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 480 | 26.7 | 0.0 |
-| 6512 | Porte de Ménilmontant | 480 | 25.4 | 0.0 |
-| 255207155 | Lassus - Delouvain | 480 | 25.0 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 481 | 33.3 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 481 | 30.1 | 0.0 |
+| 20637435296 | Haxo - Darcy | 481 | 30.1 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 481 | 28.9 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 481 | 27.7 | 0.0 |
+| 129086648 | Ceinture du Lac Inferieure - Saint-Cloud | 481 | 27.4 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 481 | 26.8 | 0.0 |
+| 6512 | Porte de Ménilmontant | 481 | 25.6 | 0.0 |
+| 255207155 | Lassus - Delouvain | 481 | 24.9 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 433 | 2026-12-29T09:21:59+00:00 | 1502 | 2.5 | 1.7 | 41.8 | 38.7 | 9.1 | 0.0 | 0 |
 | 434 | 2026-12-29T10:19:09+00:00 | 1502 | 3.1 | 3.0 | 41.9 | 38.8 | 9.9 | 0.0 | 0 |
 | 435 | 2026-12-29T11:17:47+00:00 | 1502 | 3.1 | 2.3 | 41.4 | 38.5 | 10.3 | 0.0 | 0 |
 | 436 | 2026-12-29T12:10:07+00:00 | 1502 | 3.3 | 2.6 | 41.4 | 38.4 | 10.5 | 0.0 | 0 |
@@ -87,3 +86,4 @@
 | 478 | 2026-12-31T06:55:36+00:00 | 1466 | 1.2 | 1.2 | 43.4 | 39.3 | 6.5 | 0.0 | 0 |
 | 479 | 2026-12-31T08:03:38+00:00 | 1466 | 1.5 | 1.0 | 42.9 | 38.8 | 5.9 | 0.0 | 0 |
 | 480 | 2026-12-31T09:16:07+00:00 | 1466 | 2.9 | 2.2 | 42.9 | 39.1 | 5.8 | 0.0 | 0 |
+| 481 | 2026-12-31T10:15:34+00:00 | 1466 | 3.4 | 2.4 | 42.7 | 38.9 | 6.3 | 0.0 | 0 |
