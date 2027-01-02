@@ -1,23 +1,23 @@
 # Latest KPI report
 
-*Generated automatically by `src/report.py` on 2027-01-02 17:25 UTC. Number of pipeline runs so far: **537**.*
+*Generated automatically by `src/report.py` on 2027-01-02 17:57 UTC. Number of pipeline runs so far: **538**.*
 
-## Latest run (2027-01-02T17:25:51+00:00)
+## Latest run (2027-01-02T17:56:56+00:00)
 
 | KPI | Value |
 |---|---|
 | Active stations | 1502 |
-| KPI 1 - Empty-station rate | 2.1 % |
-| KPI 2 - Full-station rate | 2.6 % |
+| KPI 1 - Empty-station rate | 2.4 % |
+| KPI 2 - Full-station rate | 2.4 % |
 | KPI 3 - Fleet availability | 39.9 % |
-| KPI 4 - E-bike share of parked bikes | 37.0 % |
+| KPI 4 - E-bike share of parked bikes | 37.1 % |
 | Weather | 5.2 °C, 0.0 mm rain |
 
 ## KPI 5 - Weather impact (rain vs dry)
 
 | weather | runs | avg_empty_station_pct | avg_full_station_pct |
 |---|---|---|---|
-| dry | 471 | 3.5 | 2.3 |
+| dry | 472 | 3.5 | 2.3 |
 | rain | 66 | 2.7 | 2.1 |
 
 ## Top 10 stations that are empty most often
@@ -25,21 +25,20 @@
 | station_id | name | snapshots | empty_pct | full_pct |
 |---|---|---|---|---|
 | 17261310217 | Saint-Germain - Verdun | 428 | 44.2 | 0.0 |
-| 54000624 | Gambetta - Tourelles | 537 | 32.0 | 0.0 |
-| 20637435296 | Haxo - Darcy | 537 | 29.6 | 0.0 |
-| 26958435 | Square des Saint-Simoniens | 537 | 28.3 | 0.0 |
-| 2515686699 | Borrégo - Gambetta | 537 | 28.3 | 0.0 |
-| 129119449 | Ménilmontant - Pelleport | 537 | 27.0 | 0.0 |
-| 6512 | Porte de Ménilmontant | 537 | 26.3 | 0.0 |
-| 255207155 | Lassus - Delouvain | 537 | 25.7 | 0.0 |
-| 20458486160 | Sérurier - Alphonse Aulard | 537 | 25.7 | 0.0 |
-| 2515701705 | Mûriers - Père Lachaise | 537 | 24.6 | 0.0 |
+| 54000624 | Gambetta - Tourelles | 538 | 32.0 | 0.0 |
+| 20637435296 | Haxo - Darcy | 538 | 29.6 | 0.0 |
+| 26958435 | Square des Saint-Simoniens | 538 | 28.3 | 0.0 |
+| 2515686699 | Borrégo - Gambetta | 538 | 28.3 | 0.0 |
+| 129119449 | Ménilmontant - Pelleport | 538 | 27.0 | 0.0 |
+| 6512 | Porte de Ménilmontant | 538 | 26.4 | 0.0 |
+| 255207155 | Lassus - Delouvain | 538 | 25.8 | 0.0 |
+| 20458486160 | Sérurier - Alphonse Aulard | 538 | 25.7 | 0.0 |
+| 2515701705 | Mûriers - Père Lachaise | 538 | 24.5 | 0.0 |
 
 ## History (last 48 runs)
 
 | run_id | run_utc | active_stations | kpi1_empty_station_pct | kpi2_full_station_pct | kpi3_fleet_availability_pct | kpi4_ebike_share_pct | temperature_c | precipitation_mm | is_rainy |
 |---|---|---|---|---|---|---|---|---|---|
-| 490 | 2026-12-31T19:16:44+00:00 | 1466 | 2.3 | 1.8 | 41.1 | 37.1 | 6.2 | 0.0 | 0 |
 | 491 | 2026-12-31T20:07:23+00:00 | 1466 | 2.3 | 2.0 | 41.4 | 37.3 | 6.0 | 0.0 | 0 |
 | 492 | 2026-12-31T21:07:22+00:00 | 1466 | 3.0 | 1.6 | 41.6 | 37.7 | 5.8 | 0.0 | 0 |
 | 493 | 2026-12-31T22:04:14+00:00 | 1466 | 3.3 | 2.6 | 42.0 | 38.2 | 5.9 | 0.1 | 1 |
@@ -87,3 +86,4 @@
 | 535 | 2027-01-02T15:58:54+00:00 | 1502 | 3.5 | 3.1 | 39.6 | 37.0 | 7.4 | 0.0 | 0 |
 | 536 | 2027-01-02T16:35:50+00:00 | 1502 | 2.9 | 3.2 | 40.0 | 37.3 | 6.7 | 0.0 | 0 |
 | 537 | 2027-01-02T17:25:51+00:00 | 1502 | 2.1 | 2.6 | 39.9 | 37.0 | 5.2 | 0.0 | 0 |
+| 538 | 2027-01-02T17:56:56+00:00 | 1502 | 2.4 | 2.4 | 39.9 | 37.1 | 5.2 | 0.0 | 0 |
